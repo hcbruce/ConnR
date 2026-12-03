@@ -53,3 +53,5 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+#Hannah added a line, and this is it :) 
